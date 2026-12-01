@@ -94,6 +94,9 @@
       e.preventDefault();
       if (a.classList.contains('img-missing')) return;
       lastFocus = a;
+      lbImg.style.display = '';
+      delete lbImg.dataset.missing;
+      lb.classList.remove('img-missing');
       lbImg.src = a.getAttribute('href');
       lbImg.alt = (a.querySelector('img') || {}).alt || '';
       lb.classList.add('open');
@@ -125,6 +128,7 @@
 
   // Mark images that already failed before this script ran
   document.querySelectorAll('img').forEach(function (img) {
+    if (img.closest('.lightbox')) return;
     if (img.complete && img.naturalWidth === 0 && window.thetaMissing) window.thetaMissing(img);
   });
 

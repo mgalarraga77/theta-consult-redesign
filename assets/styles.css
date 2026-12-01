@@ -684,3 +684,5 @@ html[lang="bg"] .intro-hero h1 { font-size: clamp(2.1rem, 4.1vw, 3.5rem); }
   .carousel .slides { min-height: 0; }
   .carousel .slide-media { min-height: 260px; }
 }
+.lightbox.img-missing { background: rgba(15,20,36,.92); }
+.lightbox.img-missing::after { content: none; }
