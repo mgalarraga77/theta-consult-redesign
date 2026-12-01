@@ -631,3 +631,8 @@ legend { font-weight: 700; font-stretch: var(--wide); font-size: 1.1rem; margin-
 @media (max-width: 900px) { .logos.five, .logos.seven { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 520px) { .logos.five, .logos.seven { grid-template-columns: repeat(2, 1fr); } }
 .area li a span.tx { color: var(--ink); font-size: 1rem; line-height: 1.5; display: block; }
+
+/* Bulgarian pages: Archivo has no Cyrillic, Roboto Flex does (with the same width axis) */
+html[lang="bg"] { --font: "Roboto Flex", "Helvetica Neue", Arial, sans-serif; }
+html[lang="bg"] h1, html[lang="bg"] .intro-hero h1 { letter-spacing: -0.03em; }
+html[lang="bg"] .intro-hero h1 { font-size: clamp(2.1rem, 4.1vw, 3.5rem); }
