@@ -863,3 +863,16 @@ html:not(.js) .values > div { border-top-color: var(--ink); }
   .js .doc-card.rv-up.in { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease, box-shadow .3s, border-color .2s, opacity .7s ease; }
   .js .doc-card.rv-up.in:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-3px); }
 }
+
+/* ===================== v9: theta instead of the radar ===================== */
+.intro-grid.centered .intro-art .theta { width: clamp(300px, 34vw, 480px); height: auto; display: block; }
+@media (max-width: 900px) { .intro-grid.centered .intro-art .theta { width: 280px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .theta .t-ring { stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; animation: tdraw 2.2s .2s cubic-bezier(.6,0,.2,1) forwards, tfill 1.2s 1.6s ease forwards; }
+  .theta .t-bar { transform-origin: 240px 240px; transform: scaleX(0); animation: tbar .9s 1.2s cubic-bezier(.2,.7,.2,1) forwards; }
+  .theta .t-glow { transform-origin: 240px 240px; animation: tbreath 6s 2s ease-in-out infinite; }
+  @keyframes tdraw { to { stroke-dashoffset: 0; } }
+  @keyframes tfill { to { fill-opacity: 1; } }
+  @keyframes tbar { to { transform: scaleX(1); } }
+  @keyframes tbreath { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.12); opacity: .6; } }
+}
