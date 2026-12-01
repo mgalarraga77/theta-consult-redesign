@@ -686,3 +686,35 @@ html[lang="bg"] .intro-hero h1 { font-size: clamp(2.1rem, 4.1vw, 3.5rem); }
 }
 .lightbox.img-missing { background: rgba(15,20,36,.92); }
 .lightbox.img-missing::after { content: none; }
+
+/* ===================== v5: full-width image banner + larger atom ===================== */
+.carousel.full { position: relative; border: 0; border-radius: 0; background: var(--ink); overflow: hidden; }
+.carousel.full .slides { position: relative; min-height: clamp(340px, 34vw, 460px); }
+.carousel.full .slide { display: block; grid-template-columns: none; }
+.carousel.full .slide.active { position: relative; min-height: clamp(340px, 34vw, 460px); }
+.carousel.full .slide-media { position: absolute; inset: 0; min-height: 0; background: var(--ink-2); }
+.carousel.full .slide-media img { transform: scale(1.04); transition: transform 8s linear; }
+.carousel.full .slide.active .slide-media img { transform: scale(1); }
+.carousel.full .slide-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27,35,64,.92) 0%, rgba(27,35,64,.72) 38%, rgba(27,35,64,.15) 75%, rgba(27,35,64,0) 100%); }
+.carousel.full .slide > .wrap { position: relative; z-index: 2; height: 100%; min-height: inherit; display: flex; align-items: center; }
+.carousel.full .slide-text { max-width: 560px; padding: 48px 0 96px; background: none; }
+.carousel.full .slide-kicker { color: var(--orange); }
+.carousel.full .slide-text h3 { color: #fff; font-size: clamp(1.7rem, 3.2vw, 2.7rem); }
+.carousel.full .slide-text p { color: #DCE0EA; }
+.carousel.full .slide-media.img-missing { border-radius: 0; background: repeating-linear-gradient(135deg, #2A3457 0 12px, #303B60 12px 24px); }
+.carousel.full .slide-media.img-missing::after { content: none; }
+.carousel.full .car-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; }
+.carousel.full .car-tabs { padding: 0; border-top: 1px solid rgba(255,255,255,.18); }
+.carousel.full .car-tabs button { color: #AEB6C9; font-size: .9rem; padding: 16px 16px 18px 0; }
+.carousel.full .car-tabs button:hover, .carousel.full .car-tabs button[aria-selected="true"] { color: #fff; }
+@media (max-width: 760px) {
+  .carousel.full .slide-text { padding: 40px 0 80px; }
+  .carousel.full .slide-media::after { background: linear-gradient(180deg, rgba(27,35,64,.55), rgba(27,35,64,.92)); }
+}
+
+/* Atom: larger, still turning */
+.intro-art .dial { width: clamp(200px, 19vw, 260px); top: -64px; left: -4%; }
+@media (prefers-reduced-motion: no-preference) {
+  .dial > path { transform-origin: 240px 240px; animation: dialturn 14s linear infinite; }
+}
+@media (max-width: 900px) { .intro-art .dial { width: 140px; top: -30px; left: -2%; } }
