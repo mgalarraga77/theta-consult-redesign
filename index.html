@@ -51,25 +51,26 @@ window.addEventListener('error',function(e){if(e.target&&e.target.tagName==='IMG
 
 <section class="intro-hero">
   <div class="wrap intro-grid centered">
-    <div class="intro-art"><svg class="dial" viewBox="0 0 480 480" aria-hidden="true">
+    <div class="intro-art"><svg class="theta" viewBox="0 0 480 480" aria-hidden="true">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F37800" stop-opacity=".55"/>
-      <stop offset=".35" stop-color="#F37800" stop-opacity=".12"/>
+    <radialGradient id="tglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F37800" stop-opacity=".45"/>
+      <stop offset=".45" stop-color="#F37800" stop-opacity=".08"/>
       <stop offset="1" stop-color="#F37800" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="tfill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".05"/>
+    </linearGradient>
   </defs>
-  <circle cx="240" cy="240" r="230" fill="url(#glow)"/>
-  <g fill="none" stroke="#fff">
-    <circle cx="240" cy="240" r="226" stroke-opacity=".14"/>
-    <circle cx="240" cy="240" r="180" stroke-opacity=".2"/>
-    <circle cx="240" cy="240" r="134" stroke-opacity=".28"/>
-    <circle cx="240" cy="240" r="88" stroke-opacity=".38"/>
+  <circle class="t-glow" cx="240" cy="240" r="230" fill="url(#tglow)"/>
+  <path class="t-ring" pathLength="1" fill="url(#tfill)" fill-rule="evenodd" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"
+    d="M240 40 A150 200 0 1 1 239.9 40 Z M240 58 A96 182 0 1 0 240.1 58 Z"/>
+  <g class="t-bar" fill="#F37800" fill-opacity=".42">
+    <rect x="152" y="230" width="176" height="20" rx="2"/>
+    <rect x="148" y="214" width="9" height="52" rx="2"/>
+    <rect x="323" y="214" width="9" height="52" rx="2"/>
   </g>
-  <g id="ticks" stroke="#fff" stroke-opacity=".55"><line x1="240.0" y1="14.0" x2="240.0" y2="28.0" stroke-width="2"/><line x1="263.6" y1="15.2" x2="262.9" y2="22.2" stroke-width="1"/><line x1="287.0" y1="18.9" x2="285.5" y2="25.8" stroke-width="1"/><line x1="309.8" y1="25.1" x2="307.7" y2="31.7" stroke-width="1"/><line x1="331.9" y1="33.5" x2="329.1" y2="39.9" stroke-width="1"/><line x1="353.0" y1="44.3" x2="346.0" y2="56.4" stroke-width="2"/><line x1="372.8" y1="57.2" x2="368.7" y2="62.8" stroke-width="1"/><line x1="391.2" y1="72.0" x2="386.5" y2="77.3" stroke-width="1"/><line x1="408.0" y1="88.8" x2="402.7" y2="93.5" stroke-width="1"/><line x1="422.8" y1="107.2" x2="417.2" y2="111.3" stroke-width="1"/><line x1="435.7" y1="127.0" x2="423.6" y2="134.0" stroke-width="2"/><line x1="446.5" y1="148.1" x2="440.1" y2="150.9" stroke-width="1"/><line x1="454.9" y1="170.2" x2="448.3" y2="172.3" stroke-width="1"/><line x1="461.1" y1="193.0" x2="454.2" y2="194.5" stroke-width="1"/><line x1="464.8" y1="216.4" x2="457.8" y2="217.1" stroke-width="1"/><line x1="466.0" y1="240.0" x2="452.0" y2="240.0" stroke-width="2"/><line x1="464.8" y1="263.6" x2="457.8" y2="262.9" stroke-width="1"/><line x1="461.1" y1="287.0" x2="454.2" y2="285.5" stroke-width="1"/><line x1="454.9" y1="309.8" x2="448.3" y2="307.7" stroke-width="1"/><line x1="446.5" y1="331.9" x2="440.1" y2="329.1" stroke-width="1"/><line x1="435.7" y1="353.0" x2="423.6" y2="346.0" stroke-width="2"/><line x1="422.8" y1="372.8" x2="417.2" y2="368.7" stroke-width="1"/><line x1="408.0" y1="391.2" x2="402.7" y2="386.5" stroke-width="1"/><line x1="391.2" y1="408.0" x2="386.5" y2="402.7" stroke-width="1"/><line x1="372.8" y1="422.8" x2="368.7" y2="417.2" stroke-width="1"/><line x1="353.0" y1="435.7" x2="346.0" y2="423.6" stroke-width="2"/><line x1="331.9" y1="446.5" x2="329.1" y2="440.1" stroke-width="1"/><line x1="309.8" y1="454.9" x2="307.7" y2="448.3" stroke-width="1"/><line x1="287.0" y1="461.1" x2="285.5" y2="454.2" stroke-width="1"/><line x1="263.6" y1="464.8" x2="262.9" y2="457.8" stroke-width="1"/><line x1="240.0" y1="466.0" x2="240.0" y2="452.0" stroke-width="2"/><line x1="216.4" y1="464.8" x2="217.1" y2="457.8" stroke-width="1"/><line x1="193.0" y1="461.1" x2="194.5" y2="454.2" stroke-width="1"/><line x1="170.2" y1="454.9" x2="172.3" y2="448.3" stroke-width="1"/><line x1="148.1" y1="446.5" x2="150.9" y2="440.1" stroke-width="1"/><line x1="127.0" y1="435.7" x2="134.0" y2="423.6" stroke-width="2"/><line x1="107.2" y1="422.8" x2="111.3" y2="417.2" stroke-width="1"/><line x1="88.8" y1="408.0" x2="93.5" y2="402.7" stroke-width="1"/><line x1="72.0" y1="391.2" x2="77.3" y2="386.5" stroke-width="1"/><line x1="57.2" y1="372.8" x2="62.8" y2="368.7" stroke-width="1"/><line x1="44.3" y1="353.0" x2="56.4" y2="346.0" stroke-width="2"/><line x1="33.5" y1="331.9" x2="39.9" y2="329.1" stroke-width="1"/><line x1="25.1" y1="309.8" x2="31.7" y2="307.7" stroke-width="1"/><line x1="18.9" y1="287.0" x2="25.8" y2="285.5" stroke-width="1"/><line x1="15.2" y1="263.6" x2="22.2" y2="262.9" stroke-width="1"/><line x1="14.0" y1="240.0" x2="28.0" y2="240.0" stroke-width="2"/><line x1="15.2" y1="216.4" x2="22.2" y2="217.1" stroke-width="1"/><line x1="18.9" y1="193.0" x2="25.8" y2="194.5" stroke-width="1"/><line x1="25.1" y1="170.2" x2="31.7" y2="172.3" stroke-width="1"/><line x1="33.5" y1="148.1" x2="39.9" y2="150.9" stroke-width="1"/><line x1="44.3" y1="127.0" x2="56.4" y2="134.0" stroke-width="2"/><line x1="57.2" y1="107.2" x2="62.8" y2="111.3" stroke-width="1"/><line x1="72.0" y1="88.8" x2="77.3" y2="93.5" stroke-width="1"/><line x1="88.8" y1="72.0" x2="93.5" y2="77.3" stroke-width="1"/><line x1="107.2" y1="57.2" x2="111.3" y2="62.8" stroke-width="1"/><line x1="127.0" y1="44.3" x2="134.0" y2="56.4" stroke-width="2"/><line x1="148.1" y1="33.5" x2="150.9" y2="39.9" stroke-width="1"/><line x1="170.2" y1="25.1" x2="172.3" y2="31.7" stroke-width="1"/><line x1="193.0" y1="18.9" x2="194.5" y2="25.8" stroke-width="1"/><line x1="216.4" y1="15.2" x2="217.1" y2="22.2" stroke-width="1"/></g>
-  <path d="M240 14 A226 226 0 0 1 455 170" fill="none" stroke="#F37800" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="240" cy="240" r="22" fill="#F37800"/>
-  <circle cx="240" cy="240" r="42" fill="none" stroke="#F37800" stroke-width="2" stroke-opacity=".7"/>
 </svg></div>
     <div class="intro-text">
       <p class="intro-kicker">Theta-Consult Ltd., Sofia</p>
