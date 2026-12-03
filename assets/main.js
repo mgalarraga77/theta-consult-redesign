@@ -161,7 +161,7 @@
   if (reduce || !('IntersectionObserver' in window)) return;
 
   // Scroll reveal: content rises in, images wipe in, siblings stagger
-  var TEXT = '.sec-head > *, .area, .values > div, .news-card, .doc-card, .tiles > article, .logos > div, .quote, .checklist li, .numbered li, .bio, .slogan, .callout, .contact-list > div, .map-card, .cta-band .wrap > *, .band-orange .wrap > *, .facts > div, .article-body > p, .article-body > h2, .article-body > ul, .form-panel, .pager, .split > .prose, .split > div:not(.gallery):not(.stack), .statement > *';
+  var TEXT = '.sec-head > *, .leader-card, .team-card, .area, .values > div, .news-card, .doc-card, .tiles > article, .logos > div, .quote, .checklist li, .numbered li, .bio, .slogan, .callout, .contact-list > div, .map-card, .cta-band .wrap > *, .band-orange .wrap > *, .facts > div, .article-body > p, .article-body > h2, .article-body > ul, .form-panel, .pager, .split > .prose, .split > div:not(.gallery):not(.stack), .statement > *';
   var IMG = '.figure, .gallery figure, .photo-cards figure, .who-img';
   function mark(sel, cls) {
     document.querySelectorAll(sel).forEach(function (el) {

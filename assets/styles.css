@@ -892,3 +892,38 @@ html:not(.js) .values > div { border-top-color: var(--ink); }
 .site-footer .top { grid-template-columns: 1.4fr 1.3fr 1fr; }
 @media (max-width: 900px) { .site-footer .top { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .site-footer .top { grid-template-columns: 1fr; } .ci-list.big .ci-val, .ci-list.big .ci-val a { font-size: 1.05rem; } }
+
+/* ===================== v11: Our Team ===================== */
+.tavatar { position: relative; margin: 0; width: 150px; aspect-ratio: 200 / 240; flex: none; }
+.tavatar.big { width: clamp(220px, 24vw, 300px); }
+.tav-photo { position: absolute; inset: 9% 13%; border-radius: 50%; overflow: hidden; background: linear-gradient(160deg, var(--ink-2), var(--ink)); display: flex; align-items: center; justify-content: center; }
+.tav-photo img { width: 100%; height: 100%; object-fit: cover; }
+.tav-init { font-weight: 750; font-stretch: var(--wide); font-size: 2.1rem; letter-spacing: .02em; color: #fff; }
+.tavatar.big .tav-init { font-size: 3.4rem; }
+.tav-ring { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tav-g { transform-origin: 100px 120px; transform: rotate(16deg); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.tav-ring ellipse { fill: none; stroke: var(--orange); stroke-width: 3; }
+.tav-ring rect { fill: var(--orange); }
+.team-card:hover .tav-g, .leader-card:hover .tav-g { transform: rotate(-16deg); }
+.tav-photo.img-missing { background: linear-gradient(160deg, var(--ink-2), var(--ink)); }
+.tav-photo.img-missing::after { color: #AEB6C9; font-size: .8rem; }
+
+.leader-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; background: #fff; border-radius: 10px; padding: clamp(28px, 4vw, 56px); margin-bottom: 64px; }
+.leader-card h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); margin-bottom: .4em; }
+.leader-text p { color: #48506A; max-width: 64ch; }
+.team-role { color: var(--orange-ink); font-weight: 650; font-size: .95rem; margin: 0 0 6px; }
+.team-sub { font-size: 1.35rem; margin: 0 0 28px; }
+.team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.team-card { background: #fff; border-radius: 10px; padding: 32px 28px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.team-card .tavatar { margin-bottom: 18px; }
+.team-card h4 { font-size: 1.15rem; margin: 0 0 4px; }
+.team-card .team-desc { color: #48506A; font-size: .95rem; margin: 8px 0 0; }
+.team-photo { margin-top: 64px; }
+.team-photo img { aspect-ratio: 21 / 9; object-fit: cover; }
+@media (max-width: 960px) { .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .leader-card { grid-template-columns: 1fr; justify-items: center; text-align: center; } .leader-text p { margin-left: auto; margin-right: auto; } }
+@media (max-width: 560px) { .team-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  .tavatar .tav-ring ellipse { stroke-dasharray: 700; stroke-dashoffset: 700; transition: stroke-dashoffset 1.6s cubic-bezier(.6,0,.2,1) calc(var(--d, 0ms) + .2s); }
+  .in .tavatar .tav-ring ellipse, .tavatar.in .tav-ring ellipse { stroke-dashoffset: 0; }
+}
