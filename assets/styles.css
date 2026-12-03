@@ -876,3 +876,19 @@ html:not(.js) .values > div { border-top-color: var(--ink); }
   @keyframes tbar { to { transform: scaleX(1); } }
   @keyframes tbreath { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.12); opacity: .6; } }
 }
+
+/* ===================== v10: contact rows with icons ===================== */
+.ci-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.ci { display: flex; align-items: center; gap: 12px; }
+.ci-ic { flex: none; width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: rgba(243,120,0,.14); }
+.ci-ic svg { width: 17px; height: 17px; fill: var(--orange); }
+.site-footer .ci-val { color: #C9CFDD; line-height: 1.4; }
+.ci-list.big { gap: 0; border-top: 1px solid var(--line); }
+.ci-list.big .ci { padding: 18px 0; border-bottom: 1px solid var(--line); gap: 18px; }
+.ci-list.big .ci-ic { width: 48px; height: 48px; background: var(--orange-soft); }
+.ci-list.big .ci-ic svg { width: 22px; height: 22px; fill: var(--orange-ink); }
+.ci-list.big .ci-val, .ci-list.big .ci-val a { font-size: 1.2rem; font-weight: 600; text-decoration: none; color: var(--ink); }
+.ci-list.big .ci-val a:hover { color: var(--orange-ink); }
+.site-footer .top { grid-template-columns: 1.4fr 1.3fr 1fr; }
+@media (max-width: 900px) { .site-footer .top { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .site-footer .top { grid-template-columns: 1fr; } .ci-list.big .ci-val, .ci-list.big .ci-val a { font-size: 1.05rem; } }
