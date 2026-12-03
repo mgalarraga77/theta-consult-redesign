@@ -937,3 +937,6 @@ html:not(.js) .values > div { border-top-color: var(--ink); }
 
 /* v13: company name above the headline in capitals */
 .intro-kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 1rem; font-weight: 700; }
+
+/* v14: company name in the same type and size as the headline, in orange */
+.intro-grid.centered .intro-kicker { font-size: clamp(1.8rem, 3.3vw, 2.9rem); font-weight: 750; font-stretch: var(--wide); line-height: 1.1; letter-spacing: -0.015em; text-transform: uppercase; color: var(--orange); margin: 0 0 .15em; }
