@@ -927,3 +927,10 @@ html:not(.js) .values > div { border-top-color: var(--ink); }
   .tavatar .tav-ring ellipse { stroke-dasharray: 700; stroke-dashoffset: 700; transition: stroke-dashoffset 1.6s cubic-bezier(.6,0,.2,1) calc(var(--d, 0ms) + .2s); }
   .in .tavatar .tav-ring ellipse, .tavatar.in .tav-ring ellipse { stroke-dashoffset: 0; }
 }
+
+/* ===================== v12: fix — clip the image, not the observed figure ===================== */
+@media (prefers-reduced-motion: no-preference) {
+  .js .rv-img, .js .rv-img.in { clip-path: none; }
+  .js .rv-img > img, .js .rv-img > a { clip-path: inset(0 0 100% 0 round 4px); transition: clip-path 1s cubic-bezier(.7,0,.2,1) var(--d, 0ms); }
+  .js .rv-img.in > img, .js .rv-img.in > a { clip-path: inset(0 0 0 0 round 4px); }
+}
